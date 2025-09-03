@@ -1,0 +1,41 @@
+.header {
+  width: 1440px;
+  height: 84px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-right{
+    display: flex;
+    gap: 30px;
+}
+.home{
+    display: flex;
+    width: 66px;
+    height: 34px;
+    color: white;
+    background-color: #c52d2f;
+    border-radius: 4px;
+    justify-content: center;    
+    text-decoration: none;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+.api{
+    display: flex;
+    width: 66px;
+    height: 34px;
+    color: white;
+    border-radius: 3px;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+} 
+.api:hover{
+    background-color: red;
+    cursor: pointer;
+}

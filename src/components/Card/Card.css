@@ -1,0 +1,21 @@
+.card img{
+    width: 250px;
+    height: 250px;
+}
+
+.cards {
+    margin: 0 auto;
+}
+.card{
+    width: 300px;
+    height: 350px;
+    padding: 30px 30px ;
+}
+.card h4{
+    color: #a78d9b;
+    text-align: center;
+}
+
+.card h4:hover{
+    color: orange;
+}

@@ -1,0 +1,119 @@
+.banner {
+    display: flex;
+    flex-direction: column;
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.top-banner {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+.top-banner img {
+    width: 257px;
+    height: 257px;
+}
+
+.banner-center {
+    color: white;
+}
+
+.link {
+    color: grey;
+}
+
+.link:hover {
+    color: orange;
+}
+
+.banner-center {
+    width: 561px;
+    height: 283px;
+}
+
+.free {
+    display: flex;
+    width: 88px;
+    height: 36px;
+    color: white;
+    background-color: rgb(12, 148, 12);
+    border-radius: 4px;
+    justify-content: center;
+    text-decoration: none;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.go {
+    display: flex;
+    width: 117px;
+    height: 36px;
+    color: white;
+    border-radius: 3px;
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: orange;
+}
+
+.lifetime {
+    color: gray;
+}
+
+.lifetime:hover {
+    color: orange;
+}
+
+.input {
+    margin-top: 40px;
+    width: 248px;
+    height: 37px;
+    border-radius: 6px;
+}
+
+.bannerCenter {
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.drink {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.banner-center h1 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.banner-center p {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.boy {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 15px;
+}
+.drink-card img{
+    width: 148px;
+    height: 148px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.drink-card{
+    width: 1440px;
+}

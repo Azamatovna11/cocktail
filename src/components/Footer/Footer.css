@@ -1,0 +1,33 @@
+.TheCocktail{
+    display: flex;
+    justify-content: space-between;
+
+    color: white;
+}
+.TheCocktail-2 {
+    display: flex;
+    width: 180px;
+    height: 104px;
+    margin-top: 50px;
+}
+.TheCocktail-2 img{
+    width: 16px;
+    height: 16px;
+}
+.TheCocktail-3{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 10px;
+
+}
+.TheCocktail-5 a{
+    color: white;
+}
+.TheCocktail-5 a:hover{
+    color: red;
+}
+.TheCocktail-3 img{
+    width: 16px;
+    height: 18px;
+}
